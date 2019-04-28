@@ -32,7 +32,8 @@ _Tips: Bạn có thể sửa được trang này. Nội dung định hướng: T
 ### Ăn sáng
 
 ### Ăn chơi, cà phê
-- [Philz coffee](https://www.philzcoffee.com/) [Nước lã có mùi cà phê](http://cafebiz.vn/che-starbucks-la-nuoc-co-mui-ca-phe-nhung-ong-dang-le-nguyen-vu-phai-hoc-tap-howard-schultz-dai-dai-20160719085935064.chn) tương đối thơm ngon và được pha tại chỗ.
+- [Happy Lemon](http://www.happy-lemon.com/en/) - Trà sữa.
+- [Philz coffee](https://www.philzcoffee.com/) - [Nước lã có mùi cà phê](http://cafebiz.vn/che-starbucks-la-nuoc-co-mui-ca-phe-nhung-ong-dang-le-nguyen-vu-phai-hoc-tap-howard-schultz-dai-dai-20160719085935064.chn) được pha tại chỗ.
 
 ### Ăn chay
 
