@@ -5,7 +5,7 @@ Bay Area là vùng địa lý chỉ vùng San Francisco và các thành phố ph
 Mục đích của trang wiki này là để chia sẻ những địa điểm mà người ở Bay Area có thể thấy hữu ích. Ai cũng có thể sửa đổi nội dung ở đây. Trang nào màu đỏ là chưa được viết.
 Các chuyên mục ở đây:
 
-### [[Nhà hàng]] hoặc [[Đồ ăn]]
+### [[Nhà hàng]] hoặc [[Đồ ăn]] - Ăn gì, ở đâu, như thế nào?
 
 ### [[Chơi]] - Các địa điểm vui chơi - du lịch - dã ngoại - giải trí.
 
