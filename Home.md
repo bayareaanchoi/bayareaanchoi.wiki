@@ -1,13 +1,19 @@
 Đây là trang mục lục của Bay Area Ăn Chơi.
 
+Mục đích của trang wiki này là để chia sẻ những địa điểm mà người ở Bay Area có thể thấy hữu ích. Ai cũng có thể sửa đổi nội dung ở đây. Đề nghị các bạn tham gia sửa đổi hạn chế tự quảng cáo cho dịch vụ của mình, trừ trang Việc làm.
+
 Các chuyên mục ở đây:
 
 ### [[Nhà hàng]]
 
-### [[Địa điểm vui chơi - du lịch - dã ngoại - giải trí]]
+### [[Chơi]] - Các địa điểm vui chơi - du lịch - dã ngoại - giải trí.
 
-### [[Văn hóa - nghệ thuật - giáo dục - khoa học]]
+### [[Văn hóa]] - Các thông tin liên quan đến các địa điểm liên quan tới văn hóa - nghệ thuật - giáo dục - khoa học.
 
-### [[Chỗ người du lịch thường thích]]
+### [[Du lịch]] - Chỗ người du lịch thường thích.
 
-### [[Các địa điểm lân cận]]
+### [[Lân cận]] - Các địa điểm lân cận.
+
+### [[Người Việt]] - Các thông tin hữu ích liên quan đến cuộc sống người Việt.
+
+### [[Việc làm]] - Các cơ hội, thông tin về việc làm.
