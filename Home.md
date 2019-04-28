@@ -1,6 +1,6 @@
 Đây là trang mục lục của Bay Area Ăn Chơi.
 
-Mục đích của trang wiki này là để chia sẻ những địa điểm mà người ở Bay Area có thể thấy hữu ích. Ai cũng có thể sửa đổi nội dung ở đây. Đề nghị các bạn tham gia sửa đổi hạn chế tự quảng cáo cho dịch vụ của mình, trừ trang Việc làm.
+Mục đích của trang wiki này là để chia sẻ những địa điểm mà người ở Bay Area có thể thấy hữu ích. Ai cũng có thể sửa đổi nội dung ở đây. Trang nào màu đỏ là chưa được viết. Đề nghị các bạn tham gia sửa đổi hạn chế tự quảng cáo cho dịch vụ của mình, trừ trang Việc làm.
 
 Các chuyên mục ở đây:
 
