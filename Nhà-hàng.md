@@ -16,7 +16,7 @@ _Tips: Bạn có thể sửa được trang này. Nội dung định hướng: T
 ## Nhà hàng Ấn Độ
 - ⭐ [Zareeen's](http://www.zareensrestaurant.com/): Nhà hàng kiểu Pakistani và Ấn Độ, được có trong danh sách Michelin's Guide, phong cách hipster. Có hai địa điểm, một ở downtown Palo Alto và một ở Mountain View cạnh Google. Giá phải chăng, chừng $20/người. Không đặt chỗ được trước, phải đứng xếp hàng. Nếu đến vào Chủ nhật thì ở Palo Alto rất đông, nhưng có thể xem được chợ nông sản/hoa quả ở Palo Alto. Tự phục vụ, có thể mua được món nước xoài của họ khi đặt hàng.
 
-- [Himalayan Kitchen])http://www.himalayan-kitchen.com/): Nhà hàng kiểu Ấn Độ, ở Mountain View. Thường là take out, giá cả và chất lượng tốt. Nếu ăn vào thứ 7 hay CN thì có thể ăn buffet. Rất cay.
+- [Himalayan Kitchen](http://www.himalayan-kitchen.com/): Nhà hàng kiểu Ấn Độ, ở Mountain View. Thường là take out, giá cả và chất lượng tốt. Nếu ăn vào thứ 7 hay CN thì có thể ăn buffet. Rất cay.
 
 ## Nhà hàng Mỹ
 
