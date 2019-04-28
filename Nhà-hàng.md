@@ -8,7 +8,7 @@ _Tips: Bạn có thể sửa được trang này. Nội dung định hướng: T
 - [Noodle Talk](https://www.noodletalk.us/) Los Altos. Nhà hàng kiểu Hồ Nam, rất nhiều món cay. Giá bình thường (~$20/món).
 
 ## Nhà hàng Nhật
-- [Kura Sushi](https://kurausa.com/) Cupertino. Nhà hàng sushi băng chuyền, giá $2/đĩa có khoảng 2 miếng. Bữa ăn bình thường giá ~$30/người. Rất đông người - nếu bạn đi vào cuối tuần thì phải chờ đợi khoảng 1h. Có thể download app Kura sushit để ước tính xem phải chờ đợi bao lâu.
+- [Kura Sushi](https://kurausa.com/) Cupertino. Nhà hàng sushi băng chuyền, giá $2/đĩa có khoảng 2 miếng. Bữa ăn bình thường giá ~$30/người. Rất đông người - nếu bạn đi vào cuối tuần thì phải chờ đợi khoảng 1h. Có thể download app Kura sushi để ước tính xem phải chờ đợi bao lâu.
 
 ## Nhà hàng Hàn Quốc
 - [Gen K BBQ](https://www.google.com/search?q=Gen+K+BBQ): Chain lẩu nướng, rải rác ở khắp nơi trong Bay Area. Buffet, giá cố định khoảng $30/người. Thường có chỗ đỗ xe, không phải đỗ ngoài đường.
