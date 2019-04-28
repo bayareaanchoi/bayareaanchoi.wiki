@@ -2,8 +2,6 @@ Chào mừng bạn với Wiki Bay Area Ăn Chơi.
 
 Bay Area là vùng địa lý chỉ vùng San Francisco và các thành phố phía nam. Đây là trung tâm văn hóa - khoa học - công nghệ ở Bắc California.
 
-![](https://upload.wikimedia.org/wikipedia/commons/d/d3/Bay_Area_Montage.png)
-
 Mục đích của trang wiki này là để chia sẻ những địa điểm mà người ở Bay Area có thể thấy hữu ích. Ai cũng có thể sửa đổi nội dung ở đây. Trang nào màu đỏ là chưa được viết. Đề nghị các bạn tham gia sửa đổi hạn chế tự quảng cáo cho dịch vụ của mình, trừ trang Việc làm.
 
 Các chuyên mục ở đây:
@@ -23,3 +21,6 @@ Các chuyên mục ở đây:
 ### [[Người Việt]] - Các thông tin hữu ích liên quan đến cuộc sống người Việt.
 
 ### [[Việc làm]] - Các cơ hội, thông tin về việc làm.
+
+
+![](https://upload.wikimedia.org/wikipedia/commons/d/d3/Bay_Area_Montage.png)
