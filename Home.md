@@ -5,13 +5,13 @@ Bay Area là vùng địa lý chỉ vùng San Francisco và các thành phố ph
 Mục đích của trang wiki này là để chia sẻ những địa điểm mà người ở Bay Area có thể thấy hữu ích. Ai cũng có thể sửa đổi nội dung ở đây. Trang nào màu đỏ là chưa được viết.
 Các chuyên mục ở đây:
 
-### [[Nhà hàng]]
+### [[Nhà hàng]] hoặc [[Đồ ăn]]
 
 ### [[Chơi]] - Các địa điểm vui chơi - du lịch - dã ngoại - giải trí.
 
 ### [[Văn hóa]] - Các thông tin liên quan đến các địa điểm liên quan tới văn hóa - nghệ thuật - giáo dục - khoa học.
 
-### [[Du lịch]] - Chỗ người du lịch thường thích.
+### [[Du lịch]] - Chỗ người du lịch tới đây thường thích xem.
 
 ### [[Lân cận]] - Các địa điểm lân cận.
 
