@@ -1,3 +1,5 @@
+Bay Area là khu vực có nhiều dân nhập cư sinh sống. Bạn có thể tìm được nhà hàng tốt với hầu như bất cứ quốc gia nào trên thế giới. Vì đây là khu vực tập trung nhiều kỹ sư người Á châu nên bạn có thể tìm được rất nhiều nhà hàng châu Á chất lượng cao tại đây. Ở phía Nam có San Jose là khu vực tập trung đông người Việt, nên có rất nhiều nhà hàng của người Việt chất lượng cao.
+
 _Tips: Bạn có thể sửa được trang này. Nội dung định hướng: Thể loại nhà hàng, vị trí, điện thoại, có đặt được chỗ trước không, giá tiền, menu đặc biệt nào ngon._
 
 ## Nhà hàng Việt
@@ -6,6 +8,7 @@ _Tips: Bạn có thể sửa được trang này. Nội dung định hướng: T
 - [Noodle Talk](https://www.noodletalk.us/) Los Altos. Nhà hàng kiểu Hồ Nam, rất nhiều món cay. Giá bình thường (~$20/món).
 
 ## Nhà hàng Nhật
+- [Kura Sushi](https://kurausa.com/) Cupertino. Nhà hàng sushi băng chuyền, giá $2/đĩa có khoảng 2 miếng. Bữa ăn bình thường giá ~$30/người. Rất đông người - nếu bạn đi vào cuối tuần thì phải chờ đợi khoảng 1h. Có thể download app Kura sushit để ước tính xem phải chờ đợi bao lâu.
 
 ## Nhà hàng Hàn Quốc
 - [Gen K BBQ](https://www.google.com/search?q=Gen+K+BBQ): Chain lẩu nướng, rải rác ở khắp nơi trong Bay Area. Buffet, giá cố định khoảng $30/người. Thường có chỗ đỗ xe, không phải đỗ ngoài đường.
@@ -17,8 +20,6 @@ _Tips: Bạn có thể sửa được trang này. Nội dung định hướng: T
 
 ## Nhà hàng Mỹ
 
-
-
 ## Nhà hàng Âu Châu
 
 ## Những nơi khác trên thế giới
@@ -26,6 +27,7 @@ _Tips: Bạn có thể sửa được trang này. Nội dung định hướng: T
 ## Các thể loại đặc biệt khác
 
 ### Michelin-rated
+- [Vào đây](https://guide.michelin.com/us/san-francisco/restaurants) để xem danh sách các nhà hàng được Michelin khuyến nghị ở khu vực Bay Area.
 
 ### Ăn sáng
 
@@ -35,5 +37,5 @@ _Tips: Bạn có thể sửa được trang này. Nội dung định hướng: T
 
 ### Bars, pubs, clubs
 
-### Không đâu vào đâu
+### Linh tinh khác
 - [Dave and Busters](https://www.daveandbusters.com/) là chain vừa phục vụ ăn cho người lớn vừa có chỗ chơi video game/arcade cho trẻ con. Giá bình thường ($20/người), đồ ăn không có gì đặc sắc.
