@@ -19,6 +19,8 @@ Các chuyên mục ở đây:
 
 ### [[Người Việt]] - Các thông tin hữu ích liên quan đến cuộc sống người Việt.
 
+### [[Dịch vụ]] - Các dịch vụ nhiều-nhanh-tốt-rẻ.
+
 ### [[Việc làm]] - Các cơ hội, thông tin về việc làm.
 
 
