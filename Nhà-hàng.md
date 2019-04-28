@@ -33,6 +33,8 @@ _Tips: Bạn có thể sửa được trang này. Nội dung định hướng: T
 
 ### Ăn chơi
 
+### Ăn chay
+
 ### Yên tĩnh, sang trọng
 
 ### Bars, pubs, clubs
