@@ -19,6 +19,7 @@ _Tips: Bạn có thể sửa được trang này. Nội dung định hướng: T
 - [Himalayan Kitchen](http://www.himalayan-kitchen.com/): Nhà hàng kiểu Ấn Độ, ở Mountain View. Thường là take out, giá cả phải chăng ($20/người). Nếu ăn vào thứ 7 hay CN thì có thể ăn buffet. Rất cay.
 
 ## Nhà hàng Mỹ
+- [The Counter](https://www.thecounter.com/) - Nhà hàng burger. Giá chừng $20-30/người. Có món [Impossible Burger](http://freakonomics.com/podcast/meat/) là burger được làm từ 100% thực vật.
 
 ## Nhà hàng Âu Châu
 
