@@ -1,0 +1,5 @@
+# Khoa học
+
+- [Children's Discovery Museum](https://www.cdm.org/) - San Jose. Có rất nhiều hoạt động trưng bày, giải trí, tìm hiểu, trải nghiệm khoa học, công nghệ, vũ trụ cho thiếu nhi. Vé vô cửa tầm $15/người, trẻ em dưới 2 tuổi được miễn phí. Parking giá $7 nhưng nếu không để ý kĩ thì rất dễ quên trả tiền lúc lấy xe ra, từ parking đi ra phải đi qua đường có đèn đỏ.
+
+- [WeirdStuff Warehouse](https://www.yelp.com/biz/weirdstuff-warehouse-sunnyvale) - Sunnyvale, Permanently Closed nhưng đưa lên đây để tưởng niệm, RIP. Là một trong những nơi thú vị nhất bay area. Tiệm chuyên bày bán các thiết bị vi tính từ đời hai ông Steve mới chập chững học làm máy Apple I. Còn có cả sách báo, tài liệu như kiểu mấy cuốn GNU Emacs Manual in ra đóng tập truyền tay nhau. Rất may là người viết đã có dịp ghé thăm một lần. Khá là tiếc khi chỗ này đóng cửa.
