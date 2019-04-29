@@ -38,6 +38,7 @@ _Tips: Bạn có thể sửa được trang này. Nội dung định hướng: T
 
 ### Ăn chơi, cà phê
 - [Happy Lemon](http://www.happy-lemon.com/en/) - Trà sữa.
+- [Gongcha](https://www.gongchausa.com/) - Trà sữa. Rải rác quanh bay area, gần trường SJSU cũng có, nhưng mà uống Happy Lemon thì ngon hơn.
 - [Philz coffee](https://www.philzcoffee.com/) - [Nước lã có mùi cà phê](http://cafebiz.vn/che-starbucks-la-nuoc-co-mui-ca-phe-nhung-ong-dang-le-nguyen-vu-phai-hoc-tap-howard-schultz-dai-dai-20160719085935064.chn) được pha tại chỗ.
 
 ### Ăn chay
