@@ -25,7 +25,7 @@ _Tips: Bạn có thể sửa được trang này. Nội dung định hướng: T
 ## Nhà hàng Mỹ
 - [The Counter](https://www.thecounter.com/) - Nhà hàng burger ở Mountain View. Giá chừng $20-30/người. Có món [Impossible Burger](http://freakonomics.com/podcast/meat/) là burger được làm từ 100% thực vật.
 
-- [Clarke's Charcual Broiler](https://www.yelp.com/biz/clarkes-charcoal-broiler-mountain-view) - Nhà hàng burger lâu đời ở Mountain View. Giá rẻ, từ $8-$15. Buổi trưa ra làm 1 phần baby back ribs và 1 ly smoothies chocolate là no đến tối. Không gian ấm cúng (trong nhà) và thoáng mát (ngoài sân). Chỗ đậu xe hơi nhỏ.
+- [Clarke's Charcual Broiler](https://www.yelp.com/biz/clarkes-charcoal-broiler-mountain-view) - Nhà hàng burger lâu đời ở Mountain View. Giá rẻ, từ $8-$15. Buổi trưa ra làm 1 phần baby back ribs và 1 ly chocolate shake là no đến tối. Không gian ấm cúng (trong nhà) và thoáng mát (ngoài sân). Chỗ đậu xe hơi nhỏ.
 
 ## Nhà hàng Âu Châu
 
