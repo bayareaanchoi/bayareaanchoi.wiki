@@ -10,6 +10,10 @@ _Tips: Bạn có thể sửa được trang này. Nội dung định hướng: T
 ## Nhà hàng Nhật
 - [Kura Sushi](https://kurausa.com/) Cupertino. Nhà hàng sushi băng chuyền, giá $2/đĩa có khoảng 2 miếng. Bữa ăn bình thường giá ~$30/người. Rất đông người - nếu bạn đi vào cuối tuần thì phải chờ đợi khoảng 1h. Có thể download app Kura sushi để ước tính xem phải chờ đợi bao lâu.
 
+- [Shabuway](https://www.yelp.com/biz/shabuway-japanese-style-hot-pot-mountain-view) Castro Street, Mountain View. Nhà hàng chuyên lẩu shabu, có stheer đi ăn 1 người hoặc một nhóm người. Đi càng đông thì chờ càng lâu. Thời gian chờ trung bình cho một nhóm 4 người vào giờ ăn trưa các ngày weekdays là tầm 30-45 phút. Nhưng được cái giá rẻ ($11-$15/người) và ngon.
+
+- [Shabu House](https://www.yelp.com/biz/shabu-house-milpitas-2) Milpitas. Thích hợp đi nhóm từ 2 người trở lên. Giá bao bụng $25/người. Thời gian chờ tầm 10 phút cho nhóm 3 người trở lên. Cuối tuần đông hơn một tí. Nhân viên rất nhiệt tình refill nước lẩu.
+
 ## Nhà hàng Hàn Quốc
 - [Gen K BBQ](https://www.google.com/search?q=Gen+K+BBQ): Chain lẩu nướng, rải rác ở khắp nơi trong Bay Area. Buffet, giá cố định khoảng $30/người. Thường có chỗ đỗ xe, không phải đỗ ngoài đường.
 
